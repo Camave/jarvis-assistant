@@ -1,0 +1,16 @@
+# Ignorer l'environnement virtuel (TRES IMPORTANT)
+env/
+venv/
+.env
+
+# Ignorer les fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Ignorer les logs et fichiers système
+*.log
+.DS_Store
+
+# (Optionnel) Ignorer les fichiers audio générés si vous ne voulez pas les stocker
+*.wav
+*.mp3
