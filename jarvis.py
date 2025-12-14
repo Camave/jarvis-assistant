@@ -10,7 +10,7 @@ pygame.mixer.init()
 
 r = sr.Recognizer()
 
-MOT_REVEIL = "ok garmin"       # Dites ce mot pour l'activer
+MOT_REVEIL = "garmin"       # Dites ce mot pour l'activer
 MOT_SOMMEIL = "dormir"       # Dites ce mot pour le remettre en veille
 MODELE = 'llama3.2'
 
